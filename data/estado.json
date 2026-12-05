@@ -1,6 +1,6 @@
 {
- "ultimo_intento": "2026-12-04T08:43:40.962Z",
+ "ultimo_intento": "2026-12-05T08:43:33.385Z",
  "ok": false,
  "metodo": "ninguno",
- "mensaje": "Claude in Chrome no estaba disponible: la tarea corrió en la nube sin acceso a la computadora"
+ "mensaje": "Claude in Chrome no estaba disponible en la ejecución en la nube; no se pudo leer Instagram."
 }
