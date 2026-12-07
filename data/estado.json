@@ -1,6 +1,6 @@
 {
- "ultimo_intento": "2026-12-06T08:43:41.542Z",
+ "ultimo_intento": "2026-12-07T08:44:00.524Z",
  "ok": false,
  "metodo": "ninguno",
- "mensaje": "Claude in Chrome no estaba disponible en esta ejecución en la nube (sin acceso a la computadora)"
+ "mensaje": "La extensión Claude in Chrome no estaba conectada en esta ejecución programada (corrió en la nube sin acceso a la computadora)."
 }
