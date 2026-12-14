@@ -1,6 +1,6 @@
 {
- "ultimo_intento": "2026-12-13T08:45:23.285Z",
+ "ultimo_intento": "2026-12-14T08:45:17.953Z",
  "ok": false,
  "metodo": "ninguno",
- "mensaje": "Claude in Chrome no estaba disponible en esta ejecución (sesión en la nube sin acceso a la computadora)"
+ "mensaje": "La extensión Claude in Chrome no está disponible en esta ejecución en la nube, no se pudo leer Instagram."
 }
